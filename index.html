@@ -54,6 +54,8 @@
   .chip.c-mid.on{background:#6b5716;border-color:#6b5716}
   .chip.c-high.on{background:#7a2222;border-color:#7a2222}
   .clabel{font-size:11.5px;color:var(--dim);margin-right:2px;align-self:center}
+  .chips label{color:var(--mut);font-size:12px}
+  .chips select{background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:7px;padding:5px 7px}
   .count{font-size:12px;color:var(--mut);margin-top:8px}
   .count b{color:var(--txt)}
 
@@ -138,19 +140,19 @@
   <header class="top">
     <div class="brand">
       <h1><span class="dot"></span>抖音电影切片 &amp; 高清全片片单</h1>
-      <p>「原片分段全片」类博主（M2电影式无解说连载号）+ 解说号 + B站高清原片 UP 主，配一份去重、标注饱和度与全片渠道的片单。只做整理与跳转，不提供下载源。</p>
+      <p>按地区、题材、年代与作品形态找片，按投稿形式找抖音博主与 B站 UP 主。站点仅整理信息与跳转，不提供下载源。</p>
     </div>
     <div class="stats" id="stats"></div>
   </header>
 
   <div class="note">
-    <b>怎么用：</b>片单里每行有「<span class="hl">搜全片</span>」（抖音搜 <code>片名 完整版</code>，命中分段连载号）和「<span class="hl">搜解说</span>」；查重框输入片名回车，立刻知道是否已在片单。想找 M2电影 那种「无解说原片分段」号，点博主库筛 <b>原片</b>；想看 B站 高清原片清单，点「B站高清原片」。
+    <b>怎么用：</b>找 M2电影同类账号，在抖音博主库筛 <b>原片分段</b>。影片可组合筛选或输入片名查重。「搜全片」打开站内搜索，片目与投稿样本不代表已核实可看、完整或高清。
   </div>
 
   <nav class="tabs" id="tabs">
-    <button data-tab="movie" class="on">片单（高清全片）</button>
+    <button data-tab="movie" class="on">选片目录</button>
     <button data-tab="blogger">博主库（抖音）</button>
-    <button data-tab="bili">B站高清原片 UP 主</button>
+    <button data-tab="bili">B站 UP 主与投稿</button>
   </nav>
 
   <div id="view"></div>
@@ -162,8 +164,8 @@
   </footer>
 </div>
 
-<script src="data.js"></script>
-<script src="bili.js"></script>
-<script src="app.js"></script>
+<script src="data.js?v=20261225"></script>
+<script src="bili.js?v=20261225"></script>
+<script src="app.js?v=20261225"></script>
 </body>
 </html>
